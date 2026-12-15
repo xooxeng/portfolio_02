@@ -134,42 +134,46 @@ fitScreen();
 updateCarousel();
 updateMenuState('home');
 
-/* ===== 커서 링 ===== */
-const cursorRing = document.querySelector('.cursor-ring');
+/* ===== 커서 링 (터치 기기에서는 실행 안 함) ===== */
+const isTouch = window.matchMedia('(hover: none), (pointer: coarse)').matches;
 
-let mouseX = 0, mouseY = 0;   // 실제 마우스 위치
-let ringX = 0, ringY = 0;     // 링 위치 (천천히 따라옴)
-let firstMove = true;         // 첫 움직임 확인용
+if (!isTouch) {
+  const cursorRing = document.querySelector('.cursor-ring');
 
-window.addEventListener('mousemove', e => {
-  mouseX = e.clientX;
-  mouseY = e.clientY;
-  if (firstMove) {            // 처음 한 번만 링을 마우스 위치로 바로 이동
-    ringX = mouseX;
-    ringY = mouseY;
-    firstMove = false;
+  let mouseX = 0, mouseY = 0;   // 실제 마우스 위치
+  let ringX = 0, ringY = 0;     // 링 위치 (천천히 따라옴)
+  let firstMove = true;         // 첫 움직임 확인용
+
+  window.addEventListener('mousemove', e => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+    if (firstMove) {            // 처음 한 번만 링을 마우스 위치로 바로 이동
+      ringX = mouseX;
+      ringY = mouseY;
+      firstMove = false;
+    }
+    cursorRing.style.opacity = 1;
+  });
+
+  // 창 밖으로 나가면 숨김
+  document.addEventListener('mouseleave', () => { cursorRing.style.opacity = 0; });
+
+  // 버튼 / 링크 위에서 커지기
+  document.addEventListener('mouseover', e => {
+    cursorRing.classList.toggle('is-hover', !!e.target.closest('a, button'));
+  });
+
+  // 클릭 효과
+  window.addEventListener('mousedown', () => cursorRing.classList.add('is-down'));
+  window.addEventListener('mouseup',   () => cursorRing.classList.remove('is-down'));
+
+  // 부드럽게 따라오기 (0.2 = 따라오는 속도, 클수록 빠름)
+  function animateRing() {
+    ringX += (mouseX - ringX) * 0.2;
+    ringY += (mouseY - ringY) * 0.2;
+    cursorRing.style.transform =
+      `translate(${ringX}px, ${ringY}px) translate(-50%, -50%)`;
+    requestAnimationFrame(animateRing);
   }
-  cursorRing.style.opacity = 1;
-});
-
-// 창 밖으로 나가면 숨김
-document.addEventListener('mouseleave', () => { cursorRing.style.opacity = 0; });
-
-// 버튼 / 링크 위에서 커지기
-document.addEventListener('mouseover', e => {
-  cursorRing.classList.toggle('is-hover', !!e.target.closest('a, button'));
-});
-
-// 클릭 효과
-window.addEventListener('mousedown', () => cursorRing.classList.add('is-down'));
-window.addEventListener('mouseup',   () => cursorRing.classList.remove('is-down'));
-
-// 부드럽게 따라오기 (0.2 = 따라오는 속도, 클수록 빠름)
-function animateRing() {
-  ringX += (mouseX - ringX) * 0.2;
-  ringY += (mouseY - ringY) * 0.2;
-  cursorRing.style.transform =
-    `translate(${ringX}px, ${ringY}px) translate(-50%, -50%)`;
-  requestAnimationFrame(animateRing);
+  animateRing();
 }
-animateRing();

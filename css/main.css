@@ -328,3 +328,9 @@ html, body {
   width: 28px;
   height: 28px;
 }
+
+@media (hover: none), (pointer: coarse) {
+  .cursor-ring {
+    display: none;
+  }
+}

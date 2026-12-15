@@ -1,0 +1,33 @@
+<svg width="82" height="122" viewBox="0 0 82 122" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_d_440_194476)">
+<use xlink:href="#stroke0_440_194476" fill="#DDC6DC"/>
+<mask id="stroke1_440_194476" maskUnits="userSpaceOnUse" x="-0.554687" y="8.00001" width="66" height="106" fill="black">
+<rect fill="white" x="-0.554687" y="8.00001" width="66" height="106"/>
+<use xlink:href="#stroke0_440_194476"/>
+</mask>
+<path d="M61.6427 14.8226L61.6427 107.177C61.6427 109.767 58.5908 111.149 56.6444 109.441L4.02482 63.2637C2.65787 62.0641 2.65788 59.9359 4.02482 58.7363L56.6444 12.5589C58.5908 10.8507 61.6427 12.2329 61.6427 14.8226Z" stroke-width="6" stroke="#F7F3F4" mask="url(#stroke1_440_194476)"/>
+</g>
+<use xlink:href="#stroke2_440_194476" fill="url(#paint0_linear_440_194476)"/>
+<mask id="stroke3_440_194476" fill="white">
+<use xlink:href="#stroke2_440_194476"/>
+</mask>
+<path d="M61.6427 14.8226L61.6427 107.177C61.6427 109.767 58.5908 111.149 56.6444 109.441L4.02482 63.2637C2.65787 62.0641 2.65788 59.9359 4.02482 58.7363L56.6444 12.5589C58.5908 10.8507 61.6427 12.2329 61.6427 14.8226Z" stroke-width="4" stroke="black" mask="url(#stroke3_440_194476)"/>
+<defs>
+<filter id="filter0_d_440_194476" x="0" y="8.79884" width="66.6426" height="106.402" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1" dy="1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_440_194476"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_440_194476" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_440_194476" x1="63.4029" y1="1.39827e-05" x2="36.9955" y2="59.4551" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F7F3F4"/>
+<stop offset="1" stop-color="#DDC6DC"/>
+</linearGradient>
+<path id="stroke0_440_194476" d="M4.02482 58.7363C2.65788 59.9359 2.65787 62.0641 4.02482 63.2637L56.6444 109.441C58.5908 111.149 61.6427 109.767 61.6427 107.177L61.6427 14.8226C61.6427 12.2329 58.5908 10.8507 56.6444 12.5589L4.02482 58.7363Z"/>
+<path id="stroke2_440_194476" d="M4.02482 58.7363C2.65788 59.9359 2.65787 62.0641 4.02482 63.2637L56.6444 109.441C58.5908 111.149 61.6427 109.767 61.6427 107.177L61.6427 14.8226C61.6427 12.2329 58.5908 10.8507 56.6444 12.5589L4.02482 58.7363Z"/>
+</defs>
+</svg>

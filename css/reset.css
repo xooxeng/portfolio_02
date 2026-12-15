@@ -1,0 +1,33 @@
+@charset "utf-8";
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
+ul, ol{
+  list-style: none;
+}
+table{
+  border-collapse: collapse;
+  width: 100%;
+}
+address, em{
+  font-style: normal;
+}
+caption, legend{
+  display: none;
+}
+input, select, fieldset, button{
+  border: 0;
+  outline: none;
+  vertical-align: top;
+}
+img{
+  vertical-align: top;
+  border: 0
+}
